@@ -1,0 +1,38 @@
+===============================================
+BAY SMOKES MENU SYNC - IMPORT INSTRUCTIONS
+===============================================
+
+Date: 2026-02-04 14:22:11
+
+To update the Google Sheet:
+
+1. Open your BETA sheet in Chrome:
+   https://sheets.google.com
+
+2. Go to File → Import
+
+3. Upload: /home/openclawuser/.openclaw/workspace/data/baysmokes_beta_menu.csv
+
+4. Select "Replace current sheet"
+
+5. Click Import
+
+6. The sheet will update with:
+   - All 110 products
+   - Latest prices
+   - Fresh dates
+   - Last updated timestamp
+
+===============================================
+AUTOMATION STATUS
+===============================================
+
+✅ Data scraped from: https://bulk.baysmokes.com
+✅ CSV file generated: /home/openclawuser/.openclaw/workspace/data/baysmokes_beta_menu.csv
+⏳ Manual import required (until OAuth is set up)
+
+Next steps:
+- Set up Google Sheets API for automatic updates
+- Or continue manual import until testing complete
+
+===============================================

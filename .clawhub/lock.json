@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-browser-clawdbot": {
+      "version": "0.1.0",
+      "installedAt": 1769961388377
+    },
+    "stealth-browser": {
+      "version": "1.0.0",
+      "installedAt": 1769972639189
+    }
+  }
+}
