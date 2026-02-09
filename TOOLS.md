@@ -1,40 +1,32 @@
 # TOOLS.md - Local Notes
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+## Environment Setup
 
-## What Goes Here
+### API Keys Configured
+- **Brave Search**: ✅ Configured (see env/config)
+- **GitHub**: ✅ Configured (see env/config)
+- **Polymarket**: Read-only via Gamma API (no key needed for data)
 
-Things like:
+### Trading Systems
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+#### Polymarket Trading
+- **Scanner**: `/root/.openclaw/workspace/skills/polymarket-trading/scanner.py`
+- **API**: Gamma API (https://gamma-api.polymarket.com)
+- **Status**: ✅ Active - scans for high-volume, liquid markets
+- **Run**: `python3 skills/polymarket-trading/scanner.py`
 
-## Examples
+#### Stock Trading
+- Location: `skills/stock-trading/` (downloaded from GitHub)
 
-```markdown
-### Cameras
+### Channels
+- **Telegram**: @roy_MGC_Bot
+  - DM Policy: Allowlist (Bill only - ID: 8074578860)
+  - Groups: Disabled
 
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
-
-### SSH
-
-- home-server → 192.168.1.100, user: admin
-
-### TTS
-
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
-```
-
-## Why Separate?
-
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
+### User
+- **Name**: Bill
+- **Location**: St. Petersburg, Florida (Eastern Time)
+- **Goals**: Quit smoking, lose 40lbs, trading systems
 
 ---
-
-Add whatever helps you do your job. This is your cheat sheet.
+Last Updated: 2026-02-09
